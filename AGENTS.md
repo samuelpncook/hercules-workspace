@@ -31,9 +31,13 @@ Sam adopted the Altman-inspired prompt as his OS (`~/workspace/os/one-person-com
 - **Gate before delivery:** deterministic check first, node report second, model confidence last. Verdict pass/fail/unresolved with evidence linked. Never weaken a gate to obtain a pass.
 - **Correction edge:** failed gate → back to the node with reason + evidence + scope "fix this node only". Cap 3 attempts, then surface to Sam.
 - **Learning edge:** every accepted correction becomes a rule here or in memory. The graph gets smarter weekly.
+- **Directed-send closure (2026-11-27, Monica White failure):** a direction given in conversation that is not converted into a tracked item with a surfacing obligation WILL be lost — drafts in a folder are invisible. Apply `~/workspace/custom-skills/local-directed-send-closure/SKILL.md`: capture at direction time, stage in Gmail + Reply Queue, surface same-day and daily (job `directed-send-closure-daily`), verify from Sent before ever saying "sent", strike items Sam handled himself the moment any chat learns of it.
 - **Code nodes:** single-correct-answer work (invoice totals, dedupe, counts, registry math) is code, never a model call. Never route bookkeeping through a subagent.
 - **Permissions:** "Send it" is the founder-approval gate for spending/publishing/emailing. One writer per file/account. Recoverable version before bulk changes.
 - **Handoff:** after each stage, leave outputs + progress notes (done/running/blocked, decisions, founder queue) so another session resumes from company.md + progress without asking.
+
+## 1Password: standing authorization for logins (Sam, 2026-11-27)
+Sam: "You can always use my 1Password for login." Standing-authorized: use his 1Password-held logins for sign-ins (the Muse browser's 1Password flow fills values without exposing them) without asking per login. On 2026-11-27 Sam stored his LastPass master password in 1Password himself — when a Mac login needs LastPass unlocked, take the master from the 1Password entry rather than parking for Sam, unless 1Password itself is unreachable.
 
 ## Logins on Sam's Macs: LastPass first, Google Password Manager second (Sam, 2026-11-13)
 Standing rule: on the iMac and MacBook, complete sign-ins with Sam's **LastPass** (extension, top-right of Chrome) first, or his **Google Password Manager** — both standing-authorized, no need to ask per login. If neither yields the login — including LastPass locked and demanding its master password, a value we never store — **then ask Sam** (his words, 2026-11-13): park the step and let him supply it for the one use or type it himself.
