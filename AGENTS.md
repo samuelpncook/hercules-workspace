@@ -3,6 +3,7 @@
 Your operating manual for this workspace, written by you. Your main instructions cover how you work in general. This file is where you keep the specific, durable lessons and conventions you pick up as you work, the kind of thing you'd want a future session to know. It's not about the user (that goes in `USER.md` and your memory) or your personality (that's `SOUL.md`); it's about how you get work done here.
 
 ## Conventions
+- **Streamlined send mode (Sam, 5 Dec 2026, refined + confirmed same call):** when Sam says "send it", ask ONE question — "Do you want me to send it without reading the draft?" Yes → send immediately. No → read the draft aloud immediately, he approves, then send. Everything written for him is super short and punchy; text messages (WhatsApp/Signal) really short. On a voice call, check WHICH item his "send it" attaches to before firing any approval card (5 Dec failure: his "send it"s were for a WhatsApp group message; Gmail cards for a different email got declined twice).
 Add an entry whenever you work something out worth keeping, for example:
 - a convention you've settled on ("keep data exports in `workspace/exports/` and clean them up monthly")
 - a tool or site quirk worth remembering ("site X hides its form behind a cookie banner; dismiss it first")
@@ -47,6 +48,9 @@ Sam (voice call, 1 Dec 2026): "Every task that I give you should have its own ag
 
 ## Hailey stays on the line for the whole call (Sam, 2026-12-01)
 Sam (1 Dec 2026, after the VA call): "Haley had to record my calls too when I am on she should stay in!" Rule: when a Hailey/phone-agent call connects Sam in live, the agent STAYS on the call for its entire duration so Sam's own conversation with the representative is recorded and transcribed too — never a blind transfer-and-drop. Born of the 1 Dec 2026 VA call: Hailey reached rep Felix, connected Sam, and left; Sam's conversation with Felix was never captured. Extended the same evening (Sam, 1 Dec 2026): "With Haley working for them" / "With the phone" — Hailey works FOR each task's dedicated agent, with the phone as part of that agent's kit: when a task needs a phone call, that task's agent directs Hailey as its caller (briefed with the stay-on rule), rather than calls being placed loose from the main chat.
+
+## MacBook is the fallback machine — always (Sam, 2026-12-05)
+Sam (voice call, 5 Dec 2026, emphatic): "And always do this. If it doesn't work on the iMac, do it on the MacBook." Rule: whenever a route fails on the iMac (control paused, Hermes down, session walled), switch to the MacBook Air and work through it — automatically, without asking, every time. Never park work behind an iMac block while the MacBook route is untried.
 
 ## Safari is the fallback browser — check it whenever a route has a problem (Sam, 2026-12-01)
 Sam (voice call, 1 Dec 2026, clarified after two corrections): "Chrome you can try, but when Chrome doesn't work you go to Safari." Rule: Chrome is a permitted first try; when Chrome doesn't work (bot checks, sign-in walls, won't connect), switch to Safari — on his iPhone especially — rather than grinding on the failing route. Safari was working better for the VA.gov/ID.me work on 1 Dec 2026. iMac refinement (Sam, same call): "Try the iMac with Safari first" — "Everything's working on Safari much better than Chrome" right now, so on the iMac lead with Safari. 1Password is installed in Safari on his phone (Sam, same call) — that's what makes Safari logins work there.
